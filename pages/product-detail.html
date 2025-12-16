@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品详情 - 菜禽直达</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/product-detail.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-info">
+                    <span>欢迎来到菜禽直达！</span>
+                    <span>客服热线：400-888-6666</span>
+                </div>
+                <div class="header-links">
+                    <a href="#">登录</a>
+                    <a href="#">注册</a>
+                    <a href="#">我的订单</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <h1><a href="../index.html" style="color: #7CB342; text-decoration: none;">菜禽直达</a></h1>
+                    <p>新鲜直达 品质保证</p>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="搜索您想要的农产品...">
+                    <button type="submit">搜索</button>
+                </div>
+                <div class="header-actions">
+                    <div class="cart-info">
+                        <a href="cart.html">
+                            <span class="cart-icon">购物车</span>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="products.html">全部商品</a></li>
+                    <li><a href="products.html">水培蔬菜区</a></li>
+                    <li><a href="products.html">传统果蔬区</a></li>
+                    <li><a href="products.html">一起拼</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">首页</a>
+            <span class="separator">></span>
+            <a href="products.html">全部商品</a>
+            <span class="separator">></span>
+            <a href="products.html">水培蔬菜区</a>
+            <span class="separator">></span>
+            <span class="current">有机番茄</span>
+        </div>
+    </section>
+
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-main">
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="mainImage" src="../images/product-tomato.jpg" alt="有机番茄">
+                        <div class="product-badge hot">热销</div>
+                    </div>
+                    <div class="thumbnail-list">
+                        <div class="thumbnail active">
+                            <img src="../images/product-tomato.jpg" alt="图片1">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="../images/product-tomato.jpg" alt="图片2">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="../images/product-tomato.jpg" alt="图片3">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="../images/product-tomato.jpg" alt="图片4">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-summary">
+                    <div class="merchant-info">
+                        <span class="merchant-label">商户：</span>
+                        <span class="merchant-name">菜禽直达旗舰店</span>
+                        <span class="merchant-badge">官方认证</span>
+                    </div>
+                    <h1 class="product-title">有机番茄</h1>
+                    <p class="product-subtitle">自然成熟 · 口感酸甜 · 营养丰富</p>
+                    
+                    <div class="product-rating-section">
+                        <div class="rating-stars">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-score">4.9分</span>
+                        </div>
+                        <div class="rating-info">
+                            <span class="reviews-count">128条评价</span>
+                            <span class="sales-count">月销量：986件</span>
+                        </div>
+                    </div>
+
+                    <div class="price-section">
+                        <div class="price-main">
+                            <span class="current-price">￥18.00</span>
+                            <span class="original-price">￥22.00</span>
+                        </div>
+                        <div class="price-info">
+                            <span class="unit-price">500g/盒</span>
+                            <span class="discount-tag">限时特惠</span>
+                        </div>
+                    </div>
+
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">产地：</span>
+                            <span class="meta-value">山东寿光</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">保质期：</span>
+                            <span class="meta-value">7天</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">配送：</span>
+                            <span class="meta-value">当日达 · 冷链配送</span>
+                        </div>
+                    </div>
+
+                    <div class="product-specs">
+                        <div class="spec-title">规格选择：</div>
+                        <div class="spec-options">
+                            <button class="spec-btn active" data-price="18.00" data-spec="500g/盒">500g/盒</button>
+                            <button class="spec-btn" data-price="34.00" data-spec="1000g/盒">1000g/盒</button>
+                            <button class="spec-btn" data-price="50.00" data-spec="1500g/盒">1500g/盒</button>
+                        </div>
+                    </div>
+
+                    <div class="quantity-section">
+                        <div class="quantity-label">数量：</div>
+                        <div class="quantity-control">
+                            <button class="quantity-btn minus">-</button>
+                            <input type="number" class="quantity-input" value="1" min="1" max="99">
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                        <span class="stock-info">库存充足</span>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn-add-cart">加入购物车</button>
+                        <button class="btn-buy-now">立即购买</button>
+                        <button class="btn-favorite">♡ 收藏</button>
+                    </div>
+
+                    <div class="service-promise">
+                        <div class="promise-item">
+                            <span class="promise-icon">✓</span>
+                            <span class="promise-text">新鲜保证</span>
+                        </div>
+                        <div class="promise-item">
+                            <span class="promise-icon">✓</span>
+                            <span class="promise-text">品质保障</span>
+                        </div>
+                        <div class="promise-item">
+                            <span class="promise-icon">✓</span>
+                            <span class="promise-text">极速配送</span>
+                        </div>
+                        <div class="promise-item">
+                            <span class="promise-icon">✓</span>
+                            <span class="promise-text">无忧退换</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-tabs">
+                <div class="tab-headers">
+                    <button class="tab-header active" data-tab="description">商品详情</button>
+                    <button class="tab-header" data-tab="specs">产品参数</button>
+                    <button class="tab-header" data-tab="reviews">用户评价</button>
+                </div>
+
+                <div class="tab-content active" id="description">
+                    <div class="detail-section">
+                        <h3>产品介绍</h3>
+                        <p>有机番茄，源自山东寿光有机农场，采用传统种植方式，自然成熟，不使用任何化学农药和化肥。每一颗番茄都经过精心挑选，确保品质上乘。</p>
+                        <p>番茄富含番茄红素、维生素C、维生素E等多种营养成分，具有抗氧化、美容养颜、增强免疫力等功效。口感酸甜适中，汁水丰富，无论是生食还是烹饪都是绝佳选择。</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3>食用建议</h3>
+                        <ul>
+                            <li>生食：清洗后直接食用，保留最多营养</li>
+                            <li>沙拉：切片搭配生菜、黄瓜等蔬菜</li>
+                            <li>炒菜：番茄炒蛋、番茄牛腩等经典菜肴</li>
+                            <li>汤羹：番茄蛋花汤、罗宋汤等</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h3>储存方式</h3>
+                        <p>收到商品后，请放置在阴凉通风处，避免阳光直射。建议在保质期内尽快食用，以保证最佳口感和营养价值。如需延长保存时间，可放入冰箱冷藏室保存。</p>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="specs">
+                    <table class="specs-table">
+                        <tr>
+                            <td class="spec-label">商品名称</td>
+                            <td class="spec-value">有机番茄</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">产地</td>
+                            <td class="spec-value">山东寿光</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">规格</td>
+                            <td class="spec-value">500g/盒</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">保质期</td>
+                            <td class="spec-value">7天</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">储存条件</td>
+                            <td class="spec-value">常温阴凉处或冷藏保存</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">认证信息</td>
+                            <td class="spec-value">国家有机产品认证</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">营养成分</td>
+                            <td class="spec-value">番茄红素、维生素C、维生素E、膳食纤维</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="tab-content" id="reviews">
+                    <div class="reviews-summary">
+                        <div class="summary-score">
+                            <div class="score-number">4.9</div>
+                            <div class="score-stars">★★★★★</div>
+                            <div class="score-text">综合评分</div>
+                        </div>
+                        <div class="summary-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">好评率</span>
+                                <span class="stat-value">98%</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">评价数</span>
+                                <span class="stat-value">128条</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reviews-list">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <span class="reviewer-name">张***</span>
+                                    <span class="review-stars">★★★★★</span>
+                                </div>
+                                <span class="review-date">2025-11-10</span>
+                            </div>
+                            <div class="review-content">
+                                番茄非常新鲜，口感很好，酸甜适中，汁水很足。包装也很严实，没有破损。第二次购买了，会继续回购！
+                            </div>
+                            <div class="review-spec">规格：500g/盒</div>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <span class="reviewer-name">李***</span>
+                                    <span class="review-stars">★★★★★</span>
+                                </div>
+                                <span class="review-date">2025-11-08</span>
+                            </div>
+                            <div class="review-content">
+                                有机番茄就是不一样，比超市买的好吃多了。送货速度也很快，第二天就收到了。给孩子做番茄炒蛋特别香！
+                            </div>
+                            <div class="review-spec">规格：1000g/盒</div>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <span class="reviewer-name">王***</span>
+                                    <span class="review-stars">★★★★☆</span>
+                                </div>
+                                <span class="review-date">2025-11-05</span>
+                            </div>
+                            <div class="review-content">
+                                整体不错，番茄很新鲜，就是有个别比较小。但是味道确实很好，值得购买。
+                            </div>
+                            <div class="review-spec">规格：500g/盒</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recommended-products">
+                <h2 class="section-title">相关推荐</h2>
+                <div class="products-grid">
+                    <div class="recommend-item">
+                        <div class="recommend-image">
+                            <img src="../images/product-cucumber.jpg" alt="水果黄瓜">
+                        </div>
+                        <h3>水果黄瓜</h3>
+                        <div class="recommend-price">
+                            <span class="price">￥12.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                    </div>
+                    <div class="recommend-item">
+                        <div class="recommend-image">
+                            <img src="../images/product-lettuce.jpg" alt="有机生菜">
+                        </div>
+                        <h3>有机生菜</h3>
+                        <div class="recommend-price">
+                            <span class="price">￥8.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                    </div>
+                    <div class="recommend-item">
+                        <div class="recommend-image">
+                            <img src="../images/product-potato.jpg" alt="农家土豆">
+                        </div>
+                        <h3>农家土豆</h3>
+                        <div class="recommend-price">
+                            <span class="price">￥6.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                    </div>
+                    <div class="recommend-item">
+                        <div class="recommend-image">
+                            <img src="../images/product-apple.jpg" alt="红富士苹果">
+                        </div>
+                        <h3>红富士苹果</h3>
+                        <div class="recommend-price">
+                            <span class="price">￥25.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <p>菜禽直达致力于为您提供最新鲜、最健康的农产品，让健康生活从餐桌开始。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="cart.html">购物车</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p>电话：400-888-6666</p>
+                    <p>邮箱：info@ynau.com</p>
+                    <p>地址：云南省昆明市云南农业大学</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/product-detail.js"></script>
+</body>
+</html>

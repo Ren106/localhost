@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车 - 菜禽直达</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-info">
+                    <span>欢迎来到菜禽直达！</span>
+                    <span>客服热线：400-888-6666</span>
+                </div>
+                <div class="header-links">
+                    <a href="#">登录</a>
+                    <a href="#">注册</a>
+                    <a href="#">我的订单</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <h1><a href="../index.html" style="color: #7CB342; text-decoration: none;">绿野农场</a></h1>
+                    <p>新鲜直达 品质保证</p>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="搜索您想要的农产品...">
+                    <button type="submit">搜索</button>
+                </div>
+                <div class="header-actions">
+                    <div class="cart-info">
+                        <a href="cart.html">
+                            <span class="cart-icon">购物车</span>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="products.html">全部商品</a></li>
+                    <li><a href="products.html">蔬菜类</a></li>
+                    <li><a href="products.html">水果类</a></li>
+                    <li><a href="products.html">粮食类</a></li>
+                    <li><a href="products.html">肉蛋类</a></li>
+                    <li><a href="#" class="nav-special">限时特价</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>购物车</h1>
+            <p>确认您的订单信息</p>
+        </div>
+    </section>
+
+    <section class="cart-main">
+        <div class="container">
+            <div class="cart-content">
+                <div class="cart-items">
+                    <div class="cart-header">
+                        <h2>购物车商品</h2>
+                        <span class="item-count">共 <span id="itemCount">3</span> 件商品</span>
+                    </div>
+                    
+                    <div class="cart-list" id="cartList">
+                        <div class="cart-item">
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="item1" checked>
+                            </div>
+                            <div class="item-image">
+                                <img src="../images/product-tomato.jpg" alt="有机番茄">
+                            </div>
+                            <div class="item-info">
+                                <h3>有机番茄</h3>
+                                <p class="item-spec">规格：500g/盒</p>
+                                <p class="item-origin">产地：山东寿光</p>
+                            </div>
+                            <div class="item-price">
+                                <span class="current-price">￥18.00</span>
+                            </div>
+                            <div class="item-quantity">
+                                <button class="qty-btn minus" onclick="changeQuantity(this, -1)">-</button>
+                                <input type="number" value="2" min="1" class="qty-input">
+                                <button class="qty-btn plus" onclick="changeQuantity(this, 1)">+</button>
+                            </div>
+                            <div class="item-total">
+                                <span class="total-price">￥36.00</span>
+                            </div>
+                            <div class="item-actions">
+                                <button class="btn-remove" onclick="removeItem(this)">删除</button>
+                            </div>
+                        </div>
+
+                        <div class="cart-item">
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="item2" checked>
+                            </div>
+                            <div class="item-image">
+                                <img src="../images/product-apple.jpg" alt="红富士苹果">
+                            </div>
+                            <div class="item-info">
+                                <h3>红富士苹果</h3>
+                                <p class="item-spec">规格：500g/袋</p>
+                                <p class="item-origin">产地：陕西洛川</p>
+                            </div>
+                            <div class="item-price">
+                                <span class="current-price">￥25.00</span>
+                            </div>
+                            <div class="item-quantity">
+                                <button class="qty-btn minus" onclick="changeQuantity(this, -1)">-</button>
+                                <input type="number" value="1" min="1" class="qty-input">
+                                <button class="qty-btn plus" onclick="changeQuantity(this, 1)">+</button>
+                            </div>
+                            <div class="item-total">
+                                <span class="total-price">￥25.00</span>
+                            </div>
+                            <div class="item-actions">
+                                <button class="btn-remove" onclick="removeItem(this)">删除</button>
+                            </div>
+                        </div>
+
+                        <div class="cart-item">
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="item3" checked>
+                            </div>
+                            <div class="item-image">
+                                <img src="../images/product-lettuce.jpg" alt="有机生菜">
+                            </div>
+                            <div class="item-info">
+                                <h3>有机生菜</h3>
+                                <p class="item-spec">规格：500g/袋</p>
+                                <p class="item-origin">产地：江苏苏州</p>
+                            </div>
+                            <div class="item-price">
+                                <span class="current-price">￥8.00</span>
+                            </div>
+                            <div class="item-quantity">
+                                <button class="qty-btn minus" onclick="changeQuantity(this, -1)">-</button>
+                                <input type="number" value="3" min="1" class="qty-input">
+                                <button class="qty-btn plus" onclick="changeQuantity(this, 1)">+</button>
+                            </div>
+                            <div class="item-total">
+                                <span class="total-price">￥24.00</span>
+                            </div>
+                            <div class="item-actions">
+                                <button class="btn-remove" onclick="removeItem(this)">删除</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-actions">
+                        <div class="select-all">
+                            <input type="checkbox" id="selectAll" checked>
+                            <label for="selectAll">全选</label>
+                        </div>
+                        <button class="btn-clear" onclick="clearCart()">清空购物车</button>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <div class="summary-card">
+                        <h3>订单摘要</h3>
+                        <div class="summary-item">
+                            <span>商品总价</span>
+                            <span id="subtotal">￥85.00</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>配送费</span>
+                            <span id="shipping">￥8.00</span>
+                        </div>
+                        <div class="summary-item discount">
+                            <span>优惠券</span>
+                            <span id="discount">-￥5.00</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-total">
+                            <span>合计</span>
+                            <span id="total">￥88.00</span>
+                        </div>
+                        <button class="btn-checkout" onclick="checkout()">立即结算</button>
+                    </div>
+
+                    <div class="coupon-section">
+                        <h4>优惠券</h4>
+                        <div class="coupon-input">
+                            <input type="text" placeholder="请输入优惠券代码" id="couponCode">
+                            <button class="btn-coupon" onclick="applyCoupon()">使用</button>
+                        </div>
+                        <div class="available-coupons">
+                            <div class="coupon-item">
+                                <div class="coupon-info">
+                                    <span class="coupon-title">新用户专享</span>
+                                    <span class="coupon-desc">满50减5元</span>
+                                </div>
+                                <button class="btn-use-coupon" onclick="useCoupon('NEW5')">使用</button>
+                            </div>
+                            <div class="coupon-item">
+                                <div class="coupon-info">
+                                    <span class="coupon-title">满减优惠</span>
+                                    <span class="coupon-desc">满100减10元</span>
+                                </div>
+                                <button class="btn-use-coupon" onclick="useCoupon('SAVE10')">使用</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recommended-products">
+        <div class="container">
+            <h2 class="section-title">推荐商品</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../images/product-cucumber.jpg" alt="水果黄瓜">
+                    </div>
+                    <div class="product-info">
+                        <h3>水果黄瓜</h3>
+                        <p class="product-desc">清脆爽口，富含维生素</p>
+                        <div class="product-price">
+                            <span class="price">￥12.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../images/product-strawberry.jpg" alt="奶油草莓">
+                    </div>
+                    <div class="product-info">
+                        <h3>奶油草莓</h3>
+                        <p class="product-desc">香甜可口，果香浓郁</p>
+                        <div class="product-price">
+                            <span class="price">￥35.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../images/product-potato.jpg" alt="农家土豆">
+                    </div>
+                    <div class="product-info">
+                        <h3>农家土豆</h3>
+                        <p class="product-desc">粉糯香甜，营养健康</p>
+                        <div class="product-price">
+                            <span class="price">￥6.00</span>
+                            <span class="unit">/500g</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <p>菜禽直达致力于为您提供最新鲜、最健康的农产品，让健康生活从餐桌开始。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="cart.html">购物车</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p>电话：400-888-6666</p>
+                    <p>邮箱：info@greenfarm.com</p>
+                    <p>地址：江苏省苏州市吴中区农业园区</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>

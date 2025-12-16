@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品中心 - 菜禽直达</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/products.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-info">
+                    <span>欢迎来到菜禽直达！</span>
+                    <span>客服热线：400-888-6666</span>
+                </div>
+                <div class="header-links">
+                    <a href="#">登录</a>
+                    <a href="#">注册</a>
+                    <a href="#">我的订单</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <h1><a href="../index.html" style="color: #7CB342; text-decoration: none;">菜禽直达</a></h1>
+                    <p>新鲜直达 品质保证</p>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="搜索您想要的农产品...">
+                    <button type="submit">搜索</button>
+                </div>
+                <div class="header-actions">
+                    <div class="cart-info">
+                        <a href="cart.html">
+                            <span class="cart-icon">购物车</span>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="products.html" class="active">全部商品</a></li>
+                    <li><a href="products.html">水培蔬菜区</a></li>
+                    <li><a href="products.html">传统果蔬区</a></li>
+                    <li><a href="products.html">一起拼</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>产品中心</h1>
+            <p>新鲜直供 品质保证</p>
+        </div>
+    </section>
+
+    <section class="product-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">全部产品</button>
+                <button class="tab-btn" data-category="vegetables">水培蔬菜区</button>
+                <button class="tab-btn" data-category="fruits">传统果蔬区</button>
+                <button class="tab-btn" data-category="grains">一起拼</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-main">
+        <div class="container">
+            <div class="products-header">
+                <div class="products-count">共找到 <span>24</span> 件商品</div>
+                <div class="products-sort">
+                    <label>排序：</label>
+                    <select>
+                        <option>综合排序</option>
+                        <option>价格从低到高</option>
+                        <option>价格从高到低</option>
+                        <option>销量优先</option>
+                        <option>好评优先</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid">
+                <div class="product-item" data-category="vegetables">
+                    <div class="product-image">
+                        <img src="../images/product-tomato.jpg" alt="有机番茄">
+                        <div class="product-badge">热销</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>有机番茄</h3>
+                        <p class="product-origin">产地：山东寿光</p>
+                        <p class="product-desc">自然成熟，口感酸甜适中，富含维生素C和番茄红素</p>
+                        <div class="product-specs">
+                            <span>规格：500g/盒</span>
+                            <span>保质期：7天</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥18.00</span>
+                            <span class="original-price">￥22.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="vegetables">
+                    <div class="product-image">
+                        <img src="../images/product-cucumber.jpg" alt="水果黄瓜">
+                    </div>
+                    <div class="product-info">
+                        <h3>水果黄瓜</h3>
+                        <p class="product-origin">产地：江苏苏州</p>
+                        <p class="product-desc">清脆爽口，富含维生素，可直接食用</p>
+                        <div class="product-specs">
+                            <span>规格：500g/袋</span>
+                            <span>保质期：5天</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥12.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="fruits">
+                    <div class="product-image">
+                        <img src="../images/product-apple.jpg" alt="红富士苹果">
+                        <div class="product-badge new">新品</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>红富士苹果</h3>
+                        <p class="product-origin">产地：陕西洛川</p>
+                        <p class="product-desc">果肉细腻，香甜多汁，营养丰富</p>
+                        <div class="product-specs">
+                            <span>规格：500g/袋</span>
+                            <span>保质期：30天</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥25.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="vegetables">
+                    <div class="product-image">
+                        <img src="../images/product-lettuce.jpg" alt="有机生菜">
+                    </div>
+                    <div class="product-info">
+                        <h3>有机生菜</h3>
+                        <p class="product-origin">产地：江苏苏州</p>
+                        <p class="product-desc">鲜嫩翠绿，营养丰富，适合沙拉</p>
+                        <div class="product-specs">
+                            <span>规格：500g/袋</span>
+                            <span>保质期：3天</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥8.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="fruits">
+                    <div class="product-image">
+                        <img src="../images/product-strawberry.jpg" alt="奶油草莓">
+                        <div class="product-badge">限时</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>奶油草莓</h3>
+                        <p class="product-origin">产地：辽宁丹东</p>
+                        <p class="product-desc">香甜可口，果香浓郁，口感细腻</p>
+                        <div class="product-specs">
+                            <span>规格：500g/盒</span>
+                            <span>保质期：3天</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥35.00</span>
+                            <span class="original-price">￥42.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="vegetables">
+                    <div class="product-image">
+                        <img src="../images/product-potato.jpg" alt="农家土豆">
+                    </div>
+                    <div class="product-info">
+                        <h3>农家土豆</h3>
+                        <p class="product-origin">产地：内蒙古</p>
+                        <p class="product-desc">粉糯香甜，营养健康，适合多种烹饪</p>
+                        <div class="product-specs">
+                            <span>规格：1000g/袋</span>
+                            <span>保质期：60天</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥6.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="grains">
+                    <div class="product-image">
+                        <img src="../images/product-rice.jpg" alt="有机大米">
+                        <div class="product-badge">推荐</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>有机大米</h3>
+                        <p class="product-origin">产地：黑龙江五常</p>
+                        <p class="product-desc">粒粒饱满，香味浓郁，营养丰富</p>
+                        <div class="product-specs">
+                            <span>规格：5kg/袋</span>
+                            <span>保质期：12个月</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥68.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="grains">
+                    <div class="product-image">
+                        <img src="../images/product-millet.jpg" alt="小米">
+                    </div>
+                    <div class="product-info">
+                        <h3>优质小米</h3>
+                        <p class="product-origin">产地：山西沁州</p>
+                        <p class="product-desc">颗粒饱满，营养丰富，适合熬粥</p>
+                        <div class="product-specs">
+                            <span>规格：1kg/袋</span>
+                            <span>保质期：18个月</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥28.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="herbs">
+                    <div class="product-image">
+                        <img src="../images/product-goji.jpg" alt="枸杞">
+                    </div>
+                    <div class="product-info">
+                        <h3>宁夏枸杞</h3>
+                        <p class="product-origin">产地：宁夏中宁</p>
+                        <p class="product-desc">颗粒饱满，色泽鲜艳，营养价值高</p>
+                        <div class="product-specs">
+                            <span>规格：250g/袋</span>
+                            <span>保质期：24个月</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">￥45.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-cart">加入购物车</button>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <p>菜禽直达致力于为您提供最新鲜、最健康的农产品，让健康生活从餐桌开始。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="cart.html">购物车</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p>电话：400-888-6666</p>
+                    <p>邮箱：info@ynau.com</p>
+                    <p>地址：云南省昆明市云南农业大学</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/products.js"></script>
+</body>
+</html>
